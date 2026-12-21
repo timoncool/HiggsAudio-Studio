@@ -1,5 +1,5 @@
 > [!WARNING]
-> **This project is no longer developed.** Text-to-speech on Higgs Audio v3, voice cloning, the AI text director, podcasts and audiobooks now live in **[Speech Studio](https://github.com/timoncool/speech-studio)**. It brings together the latest AI technology: text-to-speech with Higgs Audio v3, Fish Audio Drama 3, Qwen3-TTS and Supertonic 3, voice cloning, voice design from a description, audiobooks and podcasts, speech recognition with speaker separation on Parakeet, Nemotron and CrisperWhisper, and voice conversations with an AI agent. Free and offline, on Windows, macOS and Linux.
+> **This project is no longer maintained.** Text-to-speech on Higgs Audio v3, voice cloning, the AI text director, podcasts and audiobooks now live in **[Speech Studio](https://github.com/timoncool/speech-studio)**. It brings together the latest AI technology: text-to-speech with Higgs Audio v3, Fish Audio Drama 3, Qwen3-TTS and Supertonic 3, voice cloning, voice design from a description, audiobooks and podcasts, speech recognition with speaker separation on Parakeet, Nemotron and CrisperWhisper, and voice conversations with an AI agent. Free and offline, on Windows, macOS and Linux.
 
 <div align="center">
 
@@ -80,12 +80,8 @@ Or install one-click cross-platform via [Pinokio](https://pinokio.co/item?uri=ht
 
 | Project | Description |
 |---------|-------------|
-| [VoxCPM2 Portable](https://github.com/timoncool/VoxCPM2_portable) | Multilingual TTS + Voice Design + LoRA fine-tuning |
-| [Qwen3-TTS](https://github.com/timoncool/Qwen3-TTS_portable_rus) | Portable text-to-speech with voice cloning |
-| [ACE-Step Studio](https://github.com/timoncool/ACE-Step-Studio) | AI music studio — songs, vocals, covers, videos |
-| [Foundation Music Lab](https://github.com/timoncool/Foundation-Music-Lab) | Music generation + timeline editor |
-| [VibeVoice ASR](https://github.com/timoncool/VibeVoice_ASR_portable_ru) | Portable speech recognition |
-| [LavaSR](https://github.com/timoncool/LavaSR_portable_ru) | Portable audio enhancement |
+| [Ultimate Music Studio](https://github.com/timoncool/YuE2-Studio) | Create songs with vocals, make covers and edit the score |
+| [Speech Studio](https://github.com/timoncool/speech-studio) | Text to speech, voice cloning and transcription |
 | [SuperCaption Qwen3-VL](https://github.com/timoncool/SuperCaption_Qwen3-VL) | Portable image captioning |
 | [VideoSOS](https://github.com/timoncool/videosos) | AI video production in the browser |
 
@@ -106,24 +102,16 @@ Or install one-click cross-platform via [Pinokio](https://pinokio.co/item?uri=ht
 
 I build open-source software and do AI research. Most of what I create is free and available to everyone. Your donations help me keep creating without worrying about where the next meal comes from =)
 
+> **This project is no longer maintained.** [Download Speech Studio →](https://github.com/timoncool/speech-studio/releases/latest)
+
 <!-- donate:start -->
 <p>
-<a href="https://app.lava.top/timoncool"><img src=".github/donate/en-lava-button-7bb523e7.svg" alt="From any country, including China. One-time donation · Monthly support. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src=".github/donate/en-boosty-button-024a53dd.svg" alt="From Russia, Belarus or CIS. Monthly subscription. Visa / Mastercard from any country (USD, EUR) · Russian cards (Mir) · SBP · SberPay" width="370"></a>
+<a href="https://app.lava.top/products/b2b5622d-76aa-4f3f-a551-863974877dc5/46fa7e6f-7a34-4c7c-b171-fab47d03eae0?currency=USD"><img src="https://raw.githubusercontent.com/timoncool/timoncool/main/.github/donate/en-lava-button-7bb523e7.svg" alt="From any country, including China. One-time donation · Monthly support. Visa · Mastercard · Apple Pay · PayPal · JCB · Diners Club · Discover · PIX · SEPA · iDEAL / Wero · Bancontact · MB WAY · Mir · SBP" width="450"></a>&nbsp;&nbsp;<a href="https://boosty.to/neuro_art"><img src="https://raw.githubusercontent.com/timoncool/timoncool/main/.github/donate/en-boosty-button-024a53dd.svg" alt="From Russia, Belarus or CIS. Monthly subscription. Visa / Mastercard from any country (USD, EUR) · Russian cards (Mir) · SBP · SberPay" width="370"></a>
 </p>
 <p>
-<a href="DONATE.md"><b>All the ways to support, with instructions</b></a> · <a href="https://timoncool.github.io/YuE2-Studio/donate.html">on the site</a>
+<a href="https://github.com/timoncool/timoncool/blob/main/DONATE.md"><b>All the ways to support, with instructions</b></a>
 </p>
 <!-- donate:end -->
-
-## Star History
-
-<a href="https://github.com/timoncool/HiggsAudio-Studio/stargazers">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="docs/stars-dark.svg" />
-   <source media="(prefers-color-scheme: light)" srcset="docs/stars-light.svg" />
-   <img alt="Star History Chart" src="docs/stars-light.svg" />
- </picture>
-</a>
 
 ## License
 
